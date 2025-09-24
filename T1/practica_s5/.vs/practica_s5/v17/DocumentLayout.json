@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F8CCEB2-268E-4263-8F93-66E1A4D46D52}|ejercicio_3\\ejercicio_3.pyproj|C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_3\\ejercicio_3.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7F8CCEB2-268E-4263-8F93-66E1A4D46D52}|ejercicio_3\\ejercicio_3.pyproj|solutionrelative:ejercicio_3\\ejercicio_3.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF16050-9722-4661-A799-A46785AC8006}|ejercicio_2\\ejercicio_2.pyproj|C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_2\\ejercicio_2.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4AF16050-9722-4661-A799-A46785AC8006}|ejercicio_2\\ejercicio_2.pyproj|solutionrelative:ejercicio_2\\ejercicio_2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{287E38AC-9CA6-44C3-8531-DC6349734D67}|ejercicio_1\\ejercicio_1.pyproj|C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_1\\ejercicio_1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{287E38AC-9CA6-44C3-8531-DC6349734D67}|ejercicio_1\\ejercicio_1.pyproj|solutionrelative:ejercicio_1\\ejercicio_1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10364929-DC8E-4C5C-934E-F0F45E93E9A7}|practica_s5\\practica_s5.pyproj|C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\practica_s5\\practica_s5.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10364929-DC8E-4C5C-934E-F0F45E93E9A7}|practica_s5\\practica_s5.pyproj|solutionrelative:practica_s5\\practica_s5.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejercicio_3.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_3\\ejercicio_3.py",
+              "RelativeDocumentMoniker": "ejercicio_3\\ejercicio_3.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_3\\ejercicio_3.py",
+              "RelativeToolTip": "ejercicio_3\\ejercicio_3.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:28:05.603Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejercicio_2.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_2\\ejercicio_2.py",
+              "RelativeDocumentMoniker": "ejercicio_2\\ejercicio_2.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_2\\ejercicio_2.py",
+              "RelativeToolTip": "ejercicio_2\\ejercicio_2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:13:30.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ejercicio_1.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_1\\ejercicio_1.py",
+              "RelativeDocumentMoniker": "ejercicio_1\\ejercicio_1.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\ejercicio_1\\ejercicio_1.py",
+              "RelativeToolTip": "ejercicio_1\\ejercicio_1.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:08:16.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "practica_s5.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\practica_s5\\practica_s5.py",
+              "RelativeDocumentMoniker": "practica_s5\\practica_s5.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\practica_s5\\practica_s5\\practica_s5.py",
+              "RelativeToolTip": "practica_s5\\practica_s5.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T16:52:47.029Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

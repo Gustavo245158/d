@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "semana_6", "semana_6\semana_6.pyproj", "{3FD09509-935F-453F-BA28-E439837ACFA9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio_2", "ejercicio_2\ejercicio_2.pyproj", "{40803BA9-E4D9-447F-BE31-2C0BAF669EC0}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio_3", "ejercicio_3\ejercicio_3.pyproj", "{A36983CB-612A-4533-A313-1568E069D0B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FD09509-935F-453F-BA28-E439837ACFA9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FD09509-935F-453F-BA28-E439837ACFA9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40803BA9-E4D9-447F-BE31-2C0BAF669EC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40803BA9-E4D9-447F-BE31-2C0BAF669EC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A36983CB-612A-4533-A313-1568E069D0B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A36983CB-612A-4533-A313-1568E069D0B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {43D67A80-932D-4892-8666-51F89EA5F820}
+	EndGlobalSection
+EndGlobal

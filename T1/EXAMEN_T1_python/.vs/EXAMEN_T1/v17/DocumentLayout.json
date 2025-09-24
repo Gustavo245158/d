@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\T1\\EXAMEN_T1_python\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C5DE0E3-F598-430C-8F87-BDFC31C4A32C}|EXAMEN_T1\\EXAMEN_T1.pyproj|C:\\Users\\UPN\\Desktop\\T1\\EXAMEN_T1_python\\EXAMEN_T1\\EXAMEN_T1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4C5DE0E3-F598-430C-8F87-BDFC31C4A32C}|EXAMEN_T1\\EXAMEN_T1.pyproj|solutionrelative:EXAMEN_T1\\EXAMEN_T1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EXAMEN_T1.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\EXAMEN_T1_python\\EXAMEN_T1\\EXAMEN_T1.py",
+              "RelativeDocumentMoniker": "EXAMEN_T1\\EXAMEN_T1.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\EXAMEN_T1_python\\EXAMEN_T1\\EXAMEN_T1.py",
+              "RelativeToolTip": "EXAMEN_T1\\EXAMEN_T1.py",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAIUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T15:39:29.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

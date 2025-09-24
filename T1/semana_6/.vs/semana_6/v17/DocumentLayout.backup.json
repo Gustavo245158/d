@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A36983CB-612A-4533-A313-1568E069D0B4}|ejercicio_3\\ejercicio_3.pyproj|C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_3\\ejercicio_3.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A36983CB-612A-4533-A313-1568E069D0B4}|ejercicio_3\\ejercicio_3.pyproj|solutionrelative:ejercicio_3\\ejercicio_3.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40803BA9-E4D9-447F-BE31-2C0BAF669EC0}|ejercicio_2\\ejercicio_2.pyproj|C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_2\\ejercicio_2.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{40803BA9-E4D9-447F-BE31-2C0BAF669EC0}|ejercicio_2\\ejercicio_2.pyproj|solutionrelative:ejercicio_2\\ejercicio_2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FD09509-935F-453F-BA28-E439837ACFA9}|semana_6\\semana_6.pyproj|C:\\Users\\UPN\\Desktop\\T1\\semana_6\\semana_6\\semana_6.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3FD09509-935F-453F-BA28-E439837ACFA9}|semana_6\\semana_6.pyproj|solutionrelative:semana_6\\semana_6.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ejercicio_3.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_3\\ejercicio_3.py",
+              "RelativeDocumentMoniker": "ejercicio_3\\ejercicio_3.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_3\\ejercicio_3.py",
+              "RelativeToolTip": "ejercicio_3\\ejercicio_3.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T18:09:02.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ejercicio_2.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_2\\ejercicio_2.py",
+              "RelativeDocumentMoniker": "ejercicio_2\\ejercicio_2.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\ejercicio_2\\ejercicio_2.py",
+              "RelativeToolTip": "ejercicio_2\\ejercicio_2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:57:02.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "semana_6.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\semana_6\\semana_6.py",
+              "RelativeDocumentMoniker": "semana_6\\semana_6.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\semana_6\\semana_6\\semana_6.py",
+              "RelativeToolTip": "semana_6\\semana_6.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-24T17:46:29.417Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "practica_s5", "practica_s5\practica_s5.pyproj", "{10364929-DC8E-4C5C-934E-F0F45E93E9A7}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio_1", "ejercicio_1\ejercicio_1.pyproj", "{287E38AC-9CA6-44C3-8531-DC6349734D67}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio_2", "ejercicio_2\ejercicio_2.pyproj", "{4AF16050-9722-4661-A799-A46785AC8006}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "ejercicio_3", "ejercicio_3\ejercicio_3.pyproj", "{7F8CCEB2-268E-4263-8F93-66E1A4D46D52}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10364929-DC8E-4C5C-934E-F0F45E93E9A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10364929-DC8E-4C5C-934E-F0F45E93E9A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{287E38AC-9CA6-44C3-8531-DC6349734D67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{287E38AC-9CA6-44C3-8531-DC6349734D67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AF16050-9722-4661-A799-A46785AC8006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AF16050-9722-4661-A799-A46785AC8006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F8CCEB2-268E-4263-8F93-66E1A4D46D52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F8CCEB2-268E-4263-8F93-66E1A4D46D52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95E65D94-E5F8-41B1-9DAD-AEEF07F6FA7F}
+	EndGlobalSection
+EndGlobal
